@@ -7,9 +7,7 @@ like, using real MAVLink telemetry over PX4 SITL.
 
 https://github.com/user-attachments/assets/13ba6d74-c9e9-48ff-b754-260bb9045db4
 
-<img width="600" alt="AetherForge Storybook" src="https://github.com/user-attachments/assets/66a83d5e-ca33-410d-8a79-22db3845651e" />
-
-
+https://github.com/user-attachments/assets/53c5d3ca-2837-4264-8ec8-be98002d39bd
 
 ## What is working
 
